@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-purple: #9b2cdd;
+  --color-brand-pink: #e52d88;
+  --color-brand-blue: #3b82f6;
+  --color-brand-indigo: #4f46e5;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #ede9fe;
+}
+
+.dark body {
+  background-color: rgb(3 7 18);
+}
